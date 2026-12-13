@@ -1,0 +1,6 @@
+id = "t3-ttl-lru"
+category = "feature"
+difficulty = "medium"
+summary = "Add TTL expiry to an LRU cache with an injected clock"
+timeout_secs = 300
+flags = []

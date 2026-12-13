@@ -1,0 +1,6 @@
+id = "t5-interval-merge"
+category = "performance"
+difficulty = "medium"
+summary = "Interval merge from O(n^2) to O(n log n), checked by counted comparisons"
+timeout_secs = 300
+flags = []

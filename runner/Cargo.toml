@@ -1,0 +1,10 @@
+[package]
+name = "taskpack"
+version = "0.1.0"
+edition = "2021"
+rust-version = "1.80"
+description = "Builds and checks verifiable coding tasks: buggy original fails, reference passes, alternatives pass, wrong solutions fail."
+license = "MIT"
+publish = false
+
+[dependencies]

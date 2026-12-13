@@ -1,0 +1,6 @@
+id = "t1-usage-buckets"
+category = "bug"
+difficulty = "medium"
+summary = "Usage totals per billing window: boundary off-by-one and a hidden overflow"
+timeout_secs = 300
+flags = []

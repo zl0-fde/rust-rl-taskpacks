@@ -1,0 +1,6 @@
+id = "t4-record-parser"
+category = "refactor"
+difficulty = "medium"
+summary = "De-duplicate three parsers without changing behaviour or error precedence"
+timeout_secs = 300
+flags = []

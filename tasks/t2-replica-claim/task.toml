@@ -1,0 +1,6 @@
+id = "t2-replica-claim"
+category = "bug"
+difficulty = "hard"
+summary = "Idempotent job claim shared by several replicas: check-then-act race"
+timeout_secs = 300
+flags = []

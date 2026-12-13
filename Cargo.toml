@@ -1,0 +1,6 @@
+[workspace]
+members = ["runner"]
+# Each task environment is a standalone crate; the runner copies it into a
+# temporary directory before building, so it is never part of this workspace.
+exclude = ["tasks"]
+resolver = "2"
