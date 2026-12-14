@@ -86,5 +86,3 @@ runs.
   signal; the adversarial-store test is the deterministic one.
 - The tasks are written for this repository, modelled on patterns common in
   billing and backend services; they are not taken from a production codebase.
-
-License: MIT.
